@@ -1,4 +1,3 @@
-# ACTA 1
 ## 31/01/2023
 Integrantes:
 Javier García González, Aarón Orozco Fernández, Daniel Suárez de la Roza, Laureano Enrique Álvarez
