@@ -8,7 +8,6 @@ Objetivos cumplidos:
 * Ampliado apartado 1 de la documentación
 
 Objetivos para la semana que viene: ampliar la documentación
-Apartados a añadir en la documentación
 * Aarón: apartados 2 y 3
 * Javier: apartado 5
 * Daniel: apartados 4 y 10
