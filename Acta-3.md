@@ -4,6 +4,7 @@ Nuevo miembro en el grupo: Juan Gómez Tejeda
 ##
 Objetivos cumplidos:
 * Ampliación de la documentación
+##
 Objetivos para la siguiente sesión:
 * Terminar la primera versión de la documentación
 * Testear los proyectos de prueba
