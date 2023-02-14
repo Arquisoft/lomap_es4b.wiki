@@ -1,5 +1,5 @@
-Integrantes: Javier García González, Aarón Orozco Fernández, Daniel Suárez de la Roza, Juan Gómez Tejeda
 ## 14/02/2023
+Integrantes: Javier García González, Aarón Orozco Fernández, Daniel Suárez de la Roza, Juan Gómez Tejeda
 Nuevo miembro en el grupo: Juan Gómez Tejeda
 ##
 Objetivos cumplidos:
