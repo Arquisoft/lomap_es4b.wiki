@@ -1,0 +1,8 @@
+Integrantes: Javier García González, Aarón Orozco Fernández, Daniel Suárez de la Roza, Juan Gómez Tejeda
+## 14/02/2023
+Nuevo miembro en el grupo: Juan Gómez Tejeda
+Objetivos cumplidos:
+* Ampliación de la documentación
+Objetivos para la siguiente sesión:
+* Terminar la primera versión de la documentación
+* Testear los proyectos de prueba
