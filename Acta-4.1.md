@@ -6,4 +6,4 @@ Integrantes: Javier García González, Aarón Orozco Fernández, Daniel Suárez 
 ## Objetivos para la siguiente reunión.
 * Intentar meter datos en un pod desde la aplicación.
 ## Problemas
-No se ha podido crear la base de datos.
+* No se ha podido crear la base de datos.
