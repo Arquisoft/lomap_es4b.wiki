@@ -1,4 +1,4 @@
-##07/02/2023
+## 07/02/2023
 Participantes: Javier García González, Aarón Orozco Fernández, Daniel Suárez de la Roza
 
 En esta reunión comenzamos con la instalación de algunas herramientas y con la redacción de la documentación
