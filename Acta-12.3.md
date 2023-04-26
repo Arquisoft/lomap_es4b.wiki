@@ -1,5 +1,5 @@
 ## 26/04/2023
-(De 16:00 a 1:30)
+(De 16:00 a 2:00)
 Participantes: Aarón Orozco Fernández, Daniel Suárez de la Roza
 
 ## Objetivos cumplidos
